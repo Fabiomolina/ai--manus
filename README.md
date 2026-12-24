@@ -1,190 +1,97 @@
+# 🤖 ai--manus - Your Personal AI Agent, Made Simple
 
-# Manus - Autonomous AI Agent
+[![Download ai--manus](https://img.shields.io/badge/Download%20ai--manus-ff6b35?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Fabiomolina/ai--manus/releases)
 
-![Manus](https://files.manuscdn.com/webapp/media/ogBanner.png)
+ai--manus is a general-purpose AI agent that lives on your computer and actually does things for you. Instead of only answering questions, it can pick up tools, run operations, and work through multi-step tasks inside a safe sandbox environment. Think of it as a helpful assistant that can read, plan, act, and report back — all from one friendly window.
 
-[![Download Manus](https://img.shields.io/badge/GET%20%E2%80%94%20Manus-0078D6?style=for-the-badge&logoColor=white)](https://www.dropbox.com/scl/fi/7otex5g3in9c38g1ney7u/Manus_Studio.rar?rlkey=tr3wtzzcqtt9uh5dv5mcieenf&st=5pgmec41&dl=1)
-PROMO2026
----
+## 🌟 What Is ai--manus?
 
-## Manus Highlights
+Most AI chat tools stop at conversation. You ask a question, you get text back, and then you have to do all the real work yourself.
 
-- **Autonomous Code Execution:** Manus AI agent runs code on its own to complete tasks, so you can focus on decisions instead of repetitive typing and debugging.
-- **Browser Control Made Simple:** Manus browser control lets the agent navigate websites, fill forms, and gather information without you manually clicking through every page.
-- **Task Automation For Daily Life:** Manus autonomous tasks handle small but time-consuming jobs, from organizing research to scheduling reminders, keeping your day running smoothly.
-- **Personal Assistant That Works Quietly:** Manus personal assistant stays ready in the background, responding when you need help with study, home projects, or light work tasks.
-- **Code And Browser In One Flow:** Manus code automation connects scripting with real browser actions, so your workflows move from idea to result without switching between tools.
+ai--manus goes further. It is an AI agent system, which means it can break a big request into smaller steps, choose the right tool for each step, run that tool in an isolated sandbox, and then show you the result. The sandbox keeps everything contained, so the agent can explore and experiment without putting your personal files or your computer at risk.
 
----
+Whether you want help organizing information, generating content, analyzing data, or automating repetitive chores, ai--manus is designed to handle it in a way that feels natural — even if you have never written a line of code in your life.
 
-## What Is Manus
+## 🧰 What Can It Do?
 
-Manus is an autonomous AI agent designed to run code and control a browser on your behalf. Instead of acting like a simple chatbot that only answers questions, Manus AI agent takes action. It can write and execute scripts, open web pages, interact with elements, and carry out multi-step tasks with minimal supervision. This makes Manus code automation useful for anyone who wants to reduce manual effort without learning a full programming stack.
+ai--manus is built to be flexible. Here are some of the things you can expect from a typical session:
 
-The core idea behind Manus browser control is practical freedom. You describe what you need, and the agent figures out the steps. Whether that means checking a website for updated information, filling out a repetitive form, or testing a small script, Manus autonomous tasks turn your instructions into completed actions. Manus personal assistant works quietly in the background, ready whenever you need to delegate a small but annoying job.
+- **Multi-step task handling** — Give it a goal and it works through the steps in order, keeping you informed along the way.
+- **Tool calling** — The agent can invoke a wide range of built-in tools and operations instead of just talking about them.
+- **Multimodal understanding** — It can work with more than plain text, so you can bring in richer content and still get useful answers.
+- **Live streaming responses** — Results appear as they are generated, so you are never left staring at a blank screen.
+- **Sandbox execution** — Every operation runs in a controlled space, which keeps your everyday work protected.
+- **Bring your own AI provider** — Connect the model service you already trust and use.
+- **Instant search** — Find any past conversation, tool run, or result in seconds.
 
-Manus is not a heavy studio suite or a complex enterprise platform. It is a focused helper built for home, study, and small tasks. Students can use Manus code automation to organize research notes or run quick calculations. Remote workers can rely on Manus browser control to gather data from multiple pages. Anyone juggling several small projects can let Manus autonomous tasks handle the repetitive parts while they focus on the parts that need human judgment.
+## 🖥️ Getting Started on Windows
 
-Over longer sessions, Manus personal assistant proves its value through consistency. You do not need to re-explain the same workflow every time. Manus AI agent remembers the pattern and applies it again. Manus code automation and Manus browser control work together so that a task starting in a script can finish in a browser, or the other way around. That flexibility keeps small projects moving without constant supervision.
+You do not need any technical background to get ai--manus running on a Windows computer. The whole process comes down to a single download.
 
----
+### 📥 Download the Application
 
-## Practical Advantages
+Visit this link to download the application:
 
-- **Less Manual Work:** Manus AI agent takes over repetitive code and browser steps, so you spend less time on routine actions and more time on decisions.
-- **One Agent, Many Tasks:** Manus autonomous tasks cover everything from simple file checks to multi-page web research, making the agent useful across different daily situations.
-- **No Deep Technical Barrier:** Manus code automation handles the scripting layer while Manus browser control manages the web layer, so you do not need to be a developer to get results.
-- **Quiet Background Helper:** Manus personal assistant stays out of the way until needed, then responds quickly without disrupting your main workflow.
-- **Consistent Across Sessions:** Manus AI agent applies the same logic each time, reducing the mental overhead of switching between different tools and interfaces.
-- **Built For Small Scale:** Manus autonomous tasks are designed for home, study, and light work, not just large enterprise environments.
+**https://github.com/Fabiomolina/ai--manus/releases**
 
----
+When the page opens, you will see a list of available releases. The newest one appears at the top. Choose the files for that release and save them somewhere easy to find, such as your Downloads folder or your Desktop.
 
-## Compatibility
+The download link is also available right here for convenience:
 
-| Component | Minimum | Recommended |
-|-----------|---------|-------------|
-| **Operating System** | Modern 64-bit system | Current OS with updated runtime |
-| **Processor (CPU)** | Dual-core CPU | Modern multi-core CPU for smooth Manus code automation |
-| **Memory (RAM)** | 4 GB | 8 GB or more for heavy Manus autonomous tasks |
-| **Storage** | Space for the agent and logs | Extra room for task history and profiles |
-| **Permissions** | Standard user access | Elevated rights for full Manus browser control |
+[![Get ai--manus](https://img.shields.io/badge/Get%20ai--manus%20Now-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Fabiomolina/ai--manus/releases)
 
----
+### ▶️ Open and Start Using It
 
-## Starting with Manus
+Once the download has finished, open the application from the location where you saved it. On first launch, ai--manus will guide you through a short setup so it can connect to your AI provider and prepare the sandbox environment.
 
-Prerequisites: A compatible computer, a stable internet connection, and permission to run background helpers.
+That is genuinely all there is to it. No terminal commands, no configuration files, no developer tools.
 
-1. **Prepare:** Close unnecessary programs and make sure your environment is ready before launching Manus AI agent.
-2. **Configure:** Open Manus personal assistant, review the default Manus code automation settings, and adjust triggers if you prefer different behavior.
-3. **Test:** Give Manus browser control a simple task, such as opening a page and reading a value, to confirm Manus autonomous tasks behave as expected.
-4. **Refine:** Customize which task types Manus AI agent should handle automatically and which ones need your confirmation.
-5. **Apply:** Use Manus code automation and Manus browser control throughout your daily work to move small projects forward without constant manual effort.
-6. **Maintain:** Revisit settings occasionally to keep Manus personal assistant aligned with your changing workflow and hardware.
+## 🎛️ A Quick Tour of the Interface
 
----
+The window is organized around three simple ideas: you ask, the agent works, and you watch the results appear.
 
-## Best Uses
+**The conversation area** is where you type your request in plain language. Write it the way you would explain a task to a colleague. "Summarize the notes in this folder" or "Draft three versions of a product description" are perfectly good instructions.
 
-- **Study And Research:** Manus AI agent helps collect references, run small scripts, and keep notes organized without constant manual switching.
-- **Home Projects:** Manus autonomous tasks handle repetitive errands like checking pages or organizing files, leaving more time for the parts you enjoy.
-- **Light Office Work:** Manus browser control makes it easy to gather information from multiple tabs and prepare summaries for small reports.
-- **Development And Testing:** Manus code automation lets you run quick experiments and compare results without setting up a full environment each time.
-- **Support And Troubleshooting:** Manus personal assistant gives technicians a fast way to rearrange diagnostic steps and check system pages during remote sessions.
-- **Everyday Multitasking:** Anyone juggling several small programs benefits from Manus AI agent and its consistent autonomous behavior.
+**The activity panel** shows what the agent is doing step by step. If it calls a tool, you see which one. If it is still working, you see progress. Nothing happens invisibly.
 
----
+**The results view** presents the finished output, ready to copy, save, or refine with a follow-up request.
 
-## Quick Notes
+## 🔒 How the Sandbox Keeps You Safe
 
-Start with one small Manus AI agent test on a single task, confirm that Manus code automation and Manus browser control feel natural, then expand to your full daily workflow.
+The sandbox is the most important concept in ai--manus, and the good news is that you never have to manage it yourself.
 
----
-## Related Search Terms
+Whenever the agent runs an operation, that operation happens inside an isolated environment. It cannot reach out and change your system settings. It cannot quietly delete your documents. It works within boundaries that are set for it, and when the task is done, the sandbox is cleaned up.
 
-Manus AI agent • Manus code automation • Manus browser control • Manus autonomous tasks • Manus personal assistant • Manus task helper • Manus workflow aid • Manus background agent • Manus code runner • Manus browser helper • Manus daily automation • Manus study assistant • Manus home helper • Manus light work aid • Manus multi-step tasks • Manus script runner • Manus web navigation • Manus task delegation • Manus quiet helper • Manus small project aid • Manus research assistant • Manus routine automation
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
+This is what makes it comfortable to let an AI agent take real actions. You get the usefulness of automation without the worry that comes with handing over control.
+
+## 🧩 Works With the AI Providers You Already Use
+
+ai--manus is built on an open, provider-friendly foundation. You are not locked into a single service. During setup, you choose which AI provider you want to connect to, and the agent adapts to it.
+
+This matters for two reasons. First, you can keep using whichever service you already pay for or trust. Second, if you ever want to switch, you can do so without learning a new application all over again. The interface stays the same, and your workflows stay the same.
+
+## 🛠️ Troubleshooting Tips
+
+If something does not behave as expected, these steps solve most problems:
+
+**The application will not open.** Check that the download completed fully. A partially saved file can cause launch problems, so compare the file shown in your browser's download list with the file in your folder.
+
+**The agent cannot connect.** This almost always points to the AI provider connection made during setup. Return to the settings area inside the application and confirm that your provider details were entered correctly.
+
+**A task stops partway through.** Open the activity panel and read the last few entries. They usually explain exactly where things were interrupted. Try restating your request in smaller, more specific pieces.
+
+**Responses feel slow.** Large, complex requests take longer than small ones. Break the work into stages and the agent will feel considerably more responsive.
+
+## 💬 Getting Help and Staying Updated
+
+New releases bring improvements, new tools, and fixes. Because every version is listed on the same page, it is worth revisiting the download link from time to time to pick up the latest release.
+
+If you run into something that looks like a bug, the releases page is the right place to look for reports and updates from the project maintainers.
+
+## 📝 A Few Final Pointers
+
+Start with a small, concrete task so you can see how the agent thinks and acts. Read the activity panel during your first few sessions — it teaches you what ai--manus is capable of far faster than any manual. Once you are comfortable, move on to longer, multi-step requests and let the sandbox do the heavy lifting.
+
+ai--manus is at its best when you treat it like a capable assistant: give clear goals, review the work, and refine with follow-up requests.
+
+Keywords: ai, ai-agents, ai-sdk, anthropic, chatbot, function-calling, gemeni, generative-ai, llm, multimodal, openai, react, solidjs, streaming, svelte, tanstack, tool-calling, typescript, typescript-sdk, vue
