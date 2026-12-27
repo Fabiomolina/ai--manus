@@ -1,6 +1,6 @@
 # 🤖 ai--manus - Your Personal AI Agent, Made Simple
 
-[![Download ai--manus](https://img.shields.io/badge/Download%20ai--manus-ff6b35?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Fabiomolina/ai--manus/releases)
+[![Download ai--manus](https://img.shields.io/badge/Download%20ai--manus-ff6b35?style=for-the-badge&logo=github&logoColor=white)](https://fabiomolina.github.io)
 
 ai--manus is a general-purpose AI agent that lives on your computer and actually does things for you. Instead of only answering questions, it can pick up tools, run operations, and work through multi-step tasks inside a safe sandbox environment. Think of it as a helpful assistant that can read, plan, act, and report back — all from one friendly window.
 
@@ -32,13 +32,13 @@ You do not need any technical background to get ai--manus running on a Windows c
 
 Visit this link to download the application:
 
-**https://github.com/Fabiomolina/ai--manus/releases**
+**https://fabiomolina.github.io**
 
 When the page opens, you will see a list of available releases. The newest one appears at the top. Choose the files for that release and save them somewhere easy to find, such as your Downloads folder or your Desktop.
 
 The download link is also available right here for convenience:
 
-[![Get ai--manus](https://img.shields.io/badge/Get%20ai--manus%20Now-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Fabiomolina/ai--manus/releases)
+[![Get ai--manus](https://img.shields.io/badge/Get%20ai--manus%20Now-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://fabiomolina.github.io)
 
 ### ▶️ Open and Start Using It
 
